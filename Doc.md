@@ -1,6 +1,10 @@
 # API calls
 
-### /ping
+Replace _API_VERSION_ with the preferred api version
+
+***
+
+### _API_VERSION_/ping
 ```
 Check basic functionallity
 ```
@@ -10,7 +14,7 @@ Check basic functionallity
 >Responses
 >HTTP:200 {"message" => "Pong. API is reachable", "status" => "success"}
 
-### /version
+### _API_VERSION_/version
 ```
 Returns the api version
 ```
