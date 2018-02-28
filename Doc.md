@@ -14,6 +14,9 @@ Check basic functionallity
 >Responses
 >HTTP:200 {"message" => "Pong. API is reachable", "status" => "success"}
 
+
+***
+
 ### _API_VERSION_/version
 ```
 Returns the api version
